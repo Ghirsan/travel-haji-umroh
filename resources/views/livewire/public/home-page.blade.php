@@ -144,11 +144,11 @@
                             alt="{{ $package->title }}"
                             class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                         />
-                        <div class="absolute inset-x-0 top-0 flex items-center justify-between p-3">
-                            <flux:badge :color="$package->category->badgeColor()" size="sm">
+                        <div class="absolute inset-x-0 top-0 flex items-center justify-between bg-gradient-to-b from-black/40 to-transparent p-3">
+                            <flux:badge variant="solid" :color="$package->category->badgeColor()" size="sm" class="shadow-sm ring-1 ring-black/15">
                                 {{ $package->category->label() }}
                             </flux:badge>
-                            <span class="rounded-full bg-black/65 px-2.5 py-1 text-xs font-medium text-white backdrop-blur-xs">
+                            <span class="rounded-full bg-black/75 px-2.5 py-1 text-xs font-medium text-white shadow-sm backdrop-blur-xs">
                                 {{ $package->duration_days }} Hari
                             </span>
                         </div>
