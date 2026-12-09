@@ -4,7 +4,7 @@
     {{-- Editorial Hero --}}
     <section class="relative overflow-hidden bg-emerald-950 text-white">
         <img
-            src="/images/demo/hero-kabah.jpg"
+            src="{{ asset('images/demo/hero-kabah.jpg') }}"
             alt="Masjidil Haram dan Ka'bah"
             class="absolute inset-0 h-full w-full object-cover opacity-45"
         />
@@ -265,7 +265,7 @@
                 <figure class="group overflow-hidden rounded-2xl border border-zinc-200/70 bg-white shadow-xs">
                     <div class="aspect-[4/3] overflow-hidden">
                         <img
-                            src="{{ $item->image_path }}"
+                            src="{{ $item->imageUrl() }}"
                             alt="{{ $item->title }}"
                             class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                         />

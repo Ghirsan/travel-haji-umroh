@@ -128,6 +128,12 @@ class Package extends Model
 
     public function imageUrl(): string
     {
-        return $this->image_path ?: '/images/demo/hero-kabah.jpg';
+        $path = $this->image_path ?: 'images/demo/hero-kabah.jpg';
+
+        if (str_starts_with($path, 'http://') || str_starts_with($path, 'https://')) {
+            return $path;
+        }
+
+        return asset(ltrim($path, '/'));
     }
 }
