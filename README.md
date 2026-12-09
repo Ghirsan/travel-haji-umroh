@@ -27,3 +27,4 @@ php artisan serve
 2. **Ground with MCP** — Gunakan `fluxui-server` untuk validasi komponen Flux dan `laravel-boost` untuk inspeksi skema & log.
 3. **Verify Automatically** — Jalankan `php artisan test --compact`, `vendor/bin/pint --test`, dan `vendor/bin/phpstan analyse`.
 4. **Visual Browser QA** — Verifikasi alur pengguna lintas role melalui browser subagent.
+

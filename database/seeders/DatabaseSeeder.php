@@ -334,10 +334,9 @@ class DatabaseSeeder extends Seeder
             ['haji-furoda-langsung-berangkat', 'KLT-HJF-01', 175, 25, 'Jakarta (CGK)', 25, 21, DepartureStatus::AlmostFull, 145, 'Hotel Fairmont Jakarta'],
         ];
 
-        $departures = [];
         foreach ($departuresSpec as [$slug, $code, $daysAhead, $dur, $city, $quota, $taken, $status, $manasikAhead, $manasikLoc]) {
             $depDate = now()->addDays($daysAhead);
-            $departures[$code] = Departure::query()->create([
+            Departure::query()->create([
                 'package_id' => $packages[$slug]->id,
                 'kloter_code' => $code,
                 'departure_date' => $depDate->toDateString(),
@@ -356,7 +355,7 @@ class DatabaseSeeder extends Seeder
         $b1 = Booking::query()->create([
             'booking_code' => 'NHT-202612-DEMO',
             'user_id' => $jamaahBudi->id,
-            'departure_id' => $departures['KLT-REG-01']->id,
+            'departure_id' => Departure::query()->where('kloter_code', 'KLT-REG-01')->firstOrFail()->id,
             'agent_profile_id' => $mitraAhmad->id,
             'room_type' => RoomType::Double,
             'pax_count' => 2,
@@ -420,7 +419,7 @@ class DatabaseSeeder extends Seeder
         $b2 = Booking::query()->create([
             'booking_code' => 'NHT-202611-8821',
             'user_id' => $jamaahBudi->id,
-            'departure_id' => $departures['KLT-TRK-01']->id,
+            'departure_id' => Departure::query()->where('kloter_code', 'KLT-TRK-01')->firstOrFail()->id,
             'agent_profile_id' => null,
             'room_type' => RoomType::Quad,
             'pax_count' => 1,
@@ -457,7 +456,7 @@ class DatabaseSeeder extends Seeder
         $b3 = Booking::query()->create([
             'booking_code' => 'NHT-202612-4410',
             'user_id' => $jamaahDewi->id,
-            'departure_id' => $departures['KLT-VIP-02']->id,
+            'departure_id' => Departure::query()->where('kloter_code', 'KLT-VIP-02')->firstOrFail()->id,
             'agent_profile_id' => $mitraAhmad->id,
             'room_type' => RoomType::Triple,
             'pax_count' => 3,
@@ -494,7 +493,7 @@ class DatabaseSeeder extends Seeder
         $b4 = Booking::query()->create([
             'booking_code' => 'NHT-202610-7712',
             'user_id' => $jamaahHendra->id,
-            'departure_id' => $departures['KLT-REG-02']->id,
+            'departure_id' => Departure::query()->where('kloter_code', 'KLT-REG-02')->firstOrFail()->id,
             'agent_profile_id' => $mitraAhmad->id,
             'room_type' => RoomType::Quad,
             'pax_count' => 2,
@@ -546,7 +545,7 @@ class DatabaseSeeder extends Seeder
         $b5 = Booking::query()->create([
             'booking_code' => 'NHT-202612-9015',
             'user_id' => $jamaahNurul->id,
-            'departure_id' => $departures['KLT-HJK-01']->id,
+            'departure_id' => Departure::query()->where('kloter_code', 'KLT-HJK-01')->firstOrFail()->id,
             'agent_profile_id' => $mitraSiti->id,
             'room_type' => RoomType::Double,
             'pax_count' => 1,
