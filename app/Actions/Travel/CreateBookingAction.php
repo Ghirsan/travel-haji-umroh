@@ -111,7 +111,7 @@ class CreateBookingAction
     private function generateUniqueCode(): string
     {
         do {
-            $code = 'NHT-'.now()->format('Ym').'-'.Str::upper(Str::random(4));
+            $code = 'HUT-'.now()->format('Ym').'-'.Str::upper(Str::random(4));
         } while (Booking::query()->where('booking_code', $code)->exists());
 
         return $code;

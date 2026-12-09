@@ -9,7 +9,7 @@ beforeEach(function () {
 test('home page displays featured packages and testimonials', function () {
     $this->get(route('home'))
         ->assertOk()
-        ->assertSee('Noor Haramain Travel')
+        ->assertSee('Haji Umrah Travel')
         ->assertSee('Umroh Reguler 9 Hari');
 });
 

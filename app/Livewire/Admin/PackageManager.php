@@ -211,7 +211,7 @@ class PackageManager extends Component
             'seats_taken' => 0,
             'status' => DepartureStatus::Open,
             'manasik_date' => now()->parse($this->departureDate)->subDays(14)->toDateString(),
-            'manasik_location' => 'Kantor Pusat Noor Haramain',
+            'manasik_location' => 'Kantor Pusat '.config('travel.brand_name'),
         ]);
 
         $this->showDepartureModal = false;

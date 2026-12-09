@@ -10,9 +10,9 @@ beforeEach(function () {
 });
 
 test('role middleware enforces portal boundaries', function () {
-    $jamaah = User::query()->where('email', 'jamaah@noorharamain.id')->firstOrFail();
-    $mitra = User::query()->where('email', 'mitra@noorharamain.id')->firstOrFail();
-    $admin = User::query()->where('email', 'admin@noorharamain.id')->firstOrFail();
+    $jamaah = User::query()->where('email', 'jamaah@hajiumrahtravel.id')->firstOrFail();
+    $mitra = User::query()->where('email', 'mitra@hajiumrahtravel.id')->firstOrFail();
+    $admin = User::query()->where('email', 'admin@hajiumrahtravel.id')->firstOrFail();
 
     $this->actingAs($jamaah)->get(route('jamaah.dashboard'))->assertOk();
     $this->actingAs($jamaah)->get(route('mitra.dashboard'))->assertForbidden();
@@ -36,7 +36,7 @@ test('demo role switcher switches accounts when demo_mode is enabled and blocks 
         ->call('switchTo', 'mitra')
         ->assertRedirect(route('mitra.dashboard'));
 
-    expect(auth()->user()?->email)->toBe('mitra@noorharamain.id');
+    expect(auth()->user()?->email)->toBe('mitra@hajiumrahtravel.id');
 
     config()->set('travel.demo_mode', false);
 

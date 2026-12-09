@@ -12,7 +12,7 @@
     <form wire:submit="findBooking" class="mx-auto mt-8 flex max-w-xl gap-3 rounded-2xl border border-zinc-200 bg-white p-3 shadow-xs">
         <flux:input
             wire:model="code"
-            placeholder="Masukkan kode booking (contoh: NHT-202612-DEMO)"
+            placeholder="Masukkan kode booking (contoh: HUT-202612-DEMO)"
             class="flex-1"
         />
         <flux:button type="submit" variant="primary">Cek Status</flux:button>
@@ -21,16 +21,16 @@
     @if (config('travel.demo_mode'))
         <div class="mt-3 text-center text-xs text-zinc-500">
             Contoh kode booking demo:
-            <button type="button" wire:click="useDemoCode('NHT-202612-DEMO')" class="font-mono font-semibold text-emerald-800 underline">NHT-202612-DEMO</button>
+            <button type="button" wire:click="useDemoCode('HUT-202612-DEMO')" class="font-mono font-semibold text-emerald-800 underline">HUT-202612-DEMO</button>
             atau
-            <button type="button" wire:click="useDemoCode('NHT-202611-8821')" class="font-mono font-semibold text-emerald-800 underline">NHT-202611-8821</button>
+            <button type="button" wire:click="useDemoCode('HUT-202611-8821')" class="font-mono font-semibold text-emerald-800 underline">HUT-202611-8821</button>
         </div>
     @endif
 
     @if ($searched && $booking === null)
         <div class="mt-8 rounded-2xl border border-dashed border-zinc-300 bg-white p-8 text-center">
             <flux:heading size="lg">Kode Booking Tidak Ditemukan</flux:heading>
-            <flux:text class="mt-1">Pastikan kode booking yang Anda masukkan sudah benar, contoh: NHT-202612-DEMO.</flux:text>
+            <flux:text class="mt-1">Pastikan kode booking yang Anda masukkan sudah benar, contoh: HUT-202612-DEMO.</flux:text>
         </div>
     @elseif ($booking !== null)
         <div class="mt-8 space-y-6 rounded-2xl border border-zinc-200 bg-white p-6 shadow-xs">

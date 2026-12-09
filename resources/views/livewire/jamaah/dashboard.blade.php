@@ -68,7 +68,7 @@
             {{-- Document Checklist per Pilgrim --}}
             <div>
                 <h3 class="text-sm font-bold text-zinc-900 dark:text-white">Checklist Kelengkapan Dokumen Jamaah</h3>
-                <p class="text-xs text-zinc-500">Centang dokumen yang sudah Anda siapkan/serahkan ke kantor Noor Haramain.</p>
+                <p class="text-xs text-zinc-500">Centang dokumen yang sudah Anda siapkan/serahkan ke kantor {{ config('travel.brand_name') }}.</p>
 
                 <div class="mt-3 grid gap-4 md:grid-cols-2">
                     @foreach ($booking->pilgrims as $pilgrim)
@@ -153,7 +153,7 @@
         <form wire:submit="submitPayment" class="space-y-4">
             <div>
                 <flux:heading size="lg">Upload Bukti Pembayaran</flux:heading>
-                <flux:text>Transfer ke rekening resmi PT Noor Haramain Wisata lalu kirim konfirmasi di bawah ini.</flux:text>
+                <flux:text>Transfer ke rekening resmi {{ config('travel.company_name') }} lalu kirim konfirmasi di bawah ini.</flux:text>
             </div>
 
             <div class="grid gap-2 rounded-xl bg-zinc-50 p-3 text-xs dark:bg-zinc-800">

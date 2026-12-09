@@ -1,6 +1,6 @@
-# Noor Haramain Travel — Hajj & Umrah Web App Preview
+# Haji Umrah Travel — Hajj & Umrah Web App Preview
 
-Preview aplikasi web travel Haji & Umrah berbahasa Indonesia (**Noor Haramain Travel**), dibangun dengan **Laravel 13**, **Livewire 4**, **Flux UI**, **Tailwind CSS v4**, dan **MySQL 8.0**.
+Preview aplikasi web travel Haji & Umrah berbahasa Indonesia (**Haji Umrah Travel**), dibangun dengan **Laravel 13**, **Livewire 4**, **Flux UI**, **Tailwind CSS v4**, dan **MySQL 8.0**.
 
 ## Modul Preview
 1. **Website Publik & Katalog Paket** (`/`, `/paket`, `/paket/{slug}`) — Beranda editorial, pencarian paket, detail hotel/maskapai, kalkulator tipe kamar (Quad/Triple/Double), jadwal kloter, dan itinerary harian.
@@ -10,9 +10,9 @@ Preview aplikasi web travel Haji & Umrah berbahasa Indonesia (**Noor Haramain Tr
 
 ## Akun Demo (`DEMO_MODE=true`)
 Gunakan **Demo Role Switcher** di pojok kiri bawah halaman atau login melalui `/login` (password semua akun: `password`):
-- **Admin:** `admin@noorharamain.id`
-- **Mitra (Kode `MITRA-AHMAD`):** `mitra@noorharamain.id`
-- **Jamaah:** `jamaah@noorharamain.id`
+- **Admin:** `admin@hajiumrahtravel.id`
+- **Mitra (Kode `MITRA-AHMAD`):** `mitra@hajiumrahtravel.id`
+- **Jamaah:** `jamaah@hajiumrahtravel.id`
 
 ## Menjalankan Secara Lokal
 ```powershell

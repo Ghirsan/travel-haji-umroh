@@ -18,8 +18,8 @@ beforeEach(function () {
 });
 
 test('jamaah can submit payment proof and toggle document checklist', function () {
-    $jamaah = User::query()->where('email', 'jamaah@noorharamain.id')->firstOrFail();
-    $booking = Booking::query()->where('booking_code', 'NHT-202612-DEMO')->firstOrFail();
+    $jamaah = User::query()->where('email', 'jamaah@hajiumrahtravel.id')->firstOrFail();
+    $booking = Booking::query()->where('booking_code', 'HUT-202612-DEMO')->firstOrFail();
     $pilgrim = $booking->pilgrims()->firstOrFail();
 
     $this->actingAs($jamaah);
@@ -37,8 +37,8 @@ test('jamaah can submit payment proof and toggle document checklist', function (
 });
 
 test('admin payment verification updates booking balance and approves mitra commission', function () {
-    $admin = User::query()->where('email', 'admin@noorharamain.id')->firstOrFail();
-    $booking = Booking::query()->where('booking_code', 'NHT-202612-4410')->firstOrFail();
+    $admin = User::query()->where('email', 'admin@hajiumrahtravel.id')->firstOrFail();
+    $booking = Booking::query()->where('booking_code', 'HUT-202612-4410')->firstOrFail();
     $pendingPayment = Payment::query()->where('booking_id', $booking->id)->where('status', PaymentStatus::Pending)->firstOrFail();
 
     $this->actingAs($admin);

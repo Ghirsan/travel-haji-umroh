@@ -38,7 +38,7 @@
                     <span x-show="copied" x-cloak>Link Tersalin!</span>
                 </button>
                 <a
-                    href="https://wa.me/?text={{ urlencode('Assalamu\'alaikum, yuk cek jadwal paket Umroh & Haji resmi Noor Haramain Travel di link berikut: ' . $referralUrl) }}"
+                    href="https://wa.me/?text={{ urlencode('Assalamu\'alaikum, yuk cek jadwal paket Umroh & Haji resmi ' . config('travel.brand_name') . ' di link berikut: ' . $referralUrl) }}"
                     target="_blank"
                     class="rounded-xl border border-white/25 bg-white/10 px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-white/20"
                 >

@@ -53,8 +53,8 @@ test('guest can complete 3-step booking wizard and seat quota decrements', funct
 });
 
 test('public booking tracker locates booking by booking code', function () {
-    $this->get(route('booking.track', ['code' => 'NHT-202612-DEMO']))
+    $this->get(route('booking.track', ['code' => 'HUT-202612-DEMO']))
         ->assertOk()
-        ->assertSee('NHT-202612-DEMO')
+        ->assertSee('HUT-202612-DEMO')
         ->assertSee('Budi Santoso');
 });

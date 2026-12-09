@@ -25,9 +25,9 @@ class RoleSwitcher extends Component
         }
 
         $email = match ($role) {
-            'admin' => 'admin@noorharamain.id',
-            'mitra' => 'mitra@noorharamain.id',
-            'jamaah' => 'jamaah@noorharamain.id',
+            'admin' => 'admin@hajiumrahtravel.id',
+            'mitra' => 'mitra@hajiumrahtravel.id',
+            'jamaah' => 'jamaah@hajiumrahtravel.id',
             default => null,
         };
 

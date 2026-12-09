@@ -33,7 +33,7 @@ class DatabaseSeeder extends Seeder
         // 1. Demo Users
         $admin = User::query()->create([
             'name' => 'H. Ridwan Hakim',
-            'email' => 'admin@noorharamain.id',
+            'email' => 'admin@hajiumrahtravel.id',
             'role' => UserRole::Admin,
             'phone' => '08118889001',
             'email_verified_at' => now(),
@@ -42,7 +42,7 @@ class DatabaseSeeder extends Seeder
 
         $mitraAhmadUser = User::query()->create([
             'name' => 'Ust. Ahmad Fauzi',
-            'email' => 'mitra@noorharamain.id',
+            'email' => 'mitra@hajiumrahtravel.id',
             'role' => UserRole::Mitra,
             'phone' => '08127771001',
             'email_verified_at' => now(),
@@ -61,7 +61,7 @@ class DatabaseSeeder extends Seeder
 
         $mitraSitiUser = User::query()->create([
             'name' => 'Hj. Siti Aminah',
-            'email' => 'siti.mitra@noorharamain.id',
+            'email' => 'siti.mitra@hajiumrahtravel.id',
             'role' => UserRole::Mitra,
             'phone' => '08136662002',
             'email_verified_at' => now(),
@@ -80,7 +80,7 @@ class DatabaseSeeder extends Seeder
 
         $jamaahBudi = User::query()->create([
             'name' => 'Budi Santoso',
-            'email' => 'jamaah@noorharamain.id',
+            'email' => 'jamaah@hajiumrahtravel.id',
             'role' => UserRole::Jamaah,
             'phone' => '08129993001',
             'email_verified_at' => now(),
@@ -322,10 +322,10 @@ class DatabaseSeeder extends Seeder
         $departuresSpec = [
             ['umroh-reguler-9-hari-nyaman', 'KLT-REG-01', 35, 9, 'Jakarta (CGK)', 45, 38, DepartureStatus::Open, 21, 'Asrama Haji Pondok Gede'],
             ['umroh-reguler-9-hari-nyaman', 'KLT-REG-02', 65, 9, 'Surabaya (SUB)', 45, 42, DepartureStatus::AlmostFull, 50, 'Hotel Wyndam Surabaya'],
-            ['umroh-reguler-9-hari-nyaman', 'KLT-REG-03', 95, 9, 'Jakarta (CGK)', 45, 18, DepartureStatus::Open, 80, 'Kantor Pusat Noor Haramain'],
+            ['umroh-reguler-9-hari-nyaman', 'KLT-REG-03', 95, 9, 'Jakarta (CGK)', 45, 18, DepartureStatus::Open, 80, 'Kantor Pusat Haji Umrah Travel'],
             ['umroh-vip-syawal-bintang-5', 'KLT-VIP-01', 42, 9, 'Jakarta (CGK)', 35, 35, DepartureStatus::Full, 28, 'Hotel Sultan Jakarta'],
             ['umroh-vip-syawal-bintang-5', 'KLT-VIP-02', 78, 9, 'Jakarta (CGK)', 35, 19, DepartureStatus::Open, 64, 'Hotel Sultan Jakarta'],
-            ['umroh-plus-turki-12-hari', 'KLT-TRK-01', 50, 12, 'Jakarta (CGK)', 40, 36, DepartureStatus::AlmostFull, 36, 'Kantor Pusat Noor Haramain'],
+            ['umroh-plus-turki-12-hari', 'KLT-TRK-01', 50, 12, 'Jakarta (CGK)', 40, 36, DepartureStatus::AlmostFull, 36, 'Kantor Pusat Haji Umrah Travel'],
             ['umroh-plus-turki-12-hari', 'KLT-TRK-02', 110, 12, 'Makassar (UPG)', 36, 14, DepartureStatus::Open, 95, 'Hotel Claro Makassar'],
             ['umroh-ramadhan-lailatul-qadr-14-hari', 'KLT-RMD-01', 120, 14, 'Jakarta (CGK)', 40, 27, DepartureStatus::Open, 105, 'Masjid Agung Al-Azhar'],
             ['umroh-ramadhan-lailatul-qadr-14-hari', 'KLT-RMD-02', 150, 14, 'Surabaya (SUB)', 40, 12, DepartureStatus::Open, 135, 'Masjid Al-Akbar Surabaya'],
@@ -353,7 +353,7 @@ class DatabaseSeeder extends Seeder
         // 4. Sample Bookings, Pilgrims, Payments & Commissions
         // Booking 1: Budi Santoso (Demo Jamaah) - DP Paid + 1 Pending Installment, referred by MITRA-AHMAD
         $b1 = Booking::query()->create([
-            'booking_code' => 'NHT-202612-DEMO',
+            'booking_code' => 'HUT-202612-DEMO',
             'user_id' => $jamaahBudi->id,
             'departure_id' => Departure::query()->where('kloter_code', 'KLT-REG-01')->firstOrFail()->id,
             'agent_profile_id' => $mitraAhmad->id,
@@ -417,7 +417,7 @@ class DatabaseSeeder extends Seeder
 
         // Booking 2: Budi Santoso - Paid Full (Umroh Plus Turki)
         $b2 = Booking::query()->create([
-            'booking_code' => 'NHT-202611-8821',
+            'booking_code' => 'HUT-202611-8821',
             'user_id' => $jamaahBudi->id,
             'departure_id' => Departure::query()->where('kloter_code', 'KLT-TRK-01')->firstOrFail()->id,
             'agent_profile_id' => null,
@@ -454,7 +454,7 @@ class DatabaseSeeder extends Seeder
 
         // Booking 3: Dewi Lestari - Pending DP with Pending Payment Proof (referred by MITRA-AHMAD)
         $b3 = Booking::query()->create([
-            'booking_code' => 'NHT-202612-4410',
+            'booking_code' => 'HUT-202612-4410',
             'user_id' => $jamaahDewi->id,
             'departure_id' => Departure::query()->where('kloter_code', 'KLT-VIP-02')->firstOrFail()->id,
             'agent_profile_id' => $mitraAhmad->id,
@@ -491,7 +491,7 @@ class DatabaseSeeder extends Seeder
 
         // Booking 4: Hendra Wijaya - Paid Full (referred by MITRA-AHMAD, commission already Paid)
         $b4 = Booking::query()->create([
-            'booking_code' => 'NHT-202610-7712',
+            'booking_code' => 'HUT-202610-7712',
             'user_id' => $jamaahHendra->id,
             'departure_id' => Departure::query()->where('kloter_code', 'KLT-REG-02')->firstOrFail()->id,
             'agent_profile_id' => $mitraAhmad->id,
@@ -543,7 +543,7 @@ class DatabaseSeeder extends Seeder
 
         // Booking 5: Nurul Hidayah - Haji Khusus DP Paid (referred by MITRA-SITI)
         $b5 = Booking::query()->create([
-            'booking_code' => 'NHT-202612-9015',
+            'booking_code' => 'HUT-202612-9015',
             'user_id' => $jamaahNurul->id,
             'departure_id' => Departure::query()->where('kloter_code', 'KLT-HJK-01')->firstOrFail()->id,
             'agent_profile_id' => $mitraSiti->id,
@@ -591,7 +591,7 @@ class DatabaseSeeder extends Seeder
                 'city' => 'Jakarta Selatan',
                 'package_name' => 'Umroh VIP Syawal 9 Hari',
                 'rating' => 5,
-                'quote' => 'Alhamdulillah, pelayanan Noor Haramain sangat amanah. Hotel benar-benar di pelataran Masjidil Haram sehingga orang tua kami yang sudah sepuh bisa shalat berjamaah tanpa kesulitan.',
+                'quote' => 'Alhamdulillah, pelayanan Haji Umrah Travel sangat amanah. Hotel benar-benar di pelataran Masjidil Haram sehingga orang tua kami yang sudah sepuh bisa shalat berjamaah tanpa kesulitan.',
                 'departure_label' => 'Keberangkatan Syawal 2026',
             ],
             [

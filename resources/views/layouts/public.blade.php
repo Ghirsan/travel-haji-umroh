@@ -119,7 +119,7 @@
         </footer>
 
         <a
-            href="https://wa.me/{{ config('travel.whatsapp') }}?text={{ urlencode('Assalamu\'alaikum, saya ingin konsultasi paket Umroh/Haji dari Noor Haramain Travel.') }}"
+            href="https://wa.me/{{ config('travel.whatsapp') }}?text={{ urlencode('Assalamu\'alaikum, saya ingin konsultasi paket Umroh/Haji dari ' . config('travel.brand_name') . '.') }}"
             target="_blank"
             rel="noopener"
             class="fixed right-5 bottom-5 z-40 flex items-center gap-2 rounded-full bg-emerald-700 px-4 py-3 text-xs font-semibold text-white shadow-xl transition hover:bg-emerald-600"
