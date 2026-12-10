@@ -15,9 +15,7 @@
                     <img src="{{ $package->imageUrl() }}" alt="{{ $package->title }}" class="h-full w-full object-cover" />
                     <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
                     <div class="absolute inset-x-0 bottom-0 p-6 text-white">
-                        <flux:badge variant="solid" :color="$package->category->badgeColor()" size="sm" class="shadow-sm ring-1 ring-black/15">
-                            {{ $package->category->label() }}
-                        </flux:badge>
+                        <x-category-badge :category="$package->category" />
                         <h1 class="mt-2 font-display text-2xl font-bold sm:text-3xl">{{ $package->title }}</h1>
                         <p class="mt-1 text-sm text-zinc-200">{{ $package->subtitle }}</p>
                     </div>
