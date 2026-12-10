@@ -116,7 +116,7 @@
     </section>
 
     {{-- Featured Packages --}}
-    <section id="paket-unggulan" class="scroll-mt-20 mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
                 <p class="text-xs font-semibold uppercase tracking-widest text-amber-700">Program Pilihan</p>
@@ -199,7 +199,7 @@
     </section>
 
     {{-- Why Choose Us --}}
-    <section id="keunggulan" class="scroll-mt-20 border-y border-emerald-950/10 bg-white py-16">
+    <section class="border-y border-emerald-950/10 bg-white py-16">
         <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div class="mx-auto max-w-2xl text-center">
                 <p class="text-xs font-semibold uppercase tracking-widest text-amber-700">Keunggulan Layanan</p>

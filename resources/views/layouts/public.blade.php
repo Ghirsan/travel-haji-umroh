@@ -41,10 +41,10 @@
                     <a href="{{ route('booking.track') }}" class="transition hover:text-emerald-800 {{ request()->routeIs('booking.track') ? 'font-semibold text-emerald-900' : '' }}">
                         Cek Booking
                     </a>
-                    <a href="{{ route('home') }}#galeri" class="transition hover:text-emerald-800">
+                    <a href="{{ request()->routeIs('home') ? '#galeri' : route('home').'#galeri' }}" class="transition hover:text-emerald-800">
                         Galeri
                     </a>
-                    <a href="{{ route('home') }}#testimoni" class="transition hover:text-emerald-800">
+                    <a href="{{ request()->routeIs('home') ? '#testimoni' : route('home').'#testimoni' }}" class="transition hover:text-emerald-800">
                         Testimoni
                     </a>
                 </nav>
